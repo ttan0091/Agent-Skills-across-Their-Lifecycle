@@ -21,3 +21,7 @@ Data and prompts for the systematic review "Agent Skills across Their Lifecycle:
 | | `domain_applications_40.csv` | Coding behind the domain-application table |
 | | `security_97.csv` | Coding behind the security table |
 
+
+## License
+
+The data, prompts, and documentation in this repository are licensed under [CC BY 4.0](LICENSE). Paper titles and the passages quoted from the reviewed papers remain the property of their authors.
