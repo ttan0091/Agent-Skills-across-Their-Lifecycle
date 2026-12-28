@@ -1,0 +1,15 @@
+source,query_group,query,scope
+arXiv,core,"""agent skill"" | ""agent skills"" | ""SKILL.md"" | ""agentic skill"" | ""LLM agent skill""",fielded search
+arXiv,sensitivity,ti:skill AND all:agent,
+arXiv,compound titles,ti:skill* AND all:agent,
+arXiv,artifact terms,"(""skill file"" | ""skill package"" | ""skill library"" | ""skill repository"" | ""skill bank"") AND (agent | LLM)",
+ACM Digital Library,core,five core phrases in AllField,
+IEEE Xplore,core,five core phrases in All Metadata,
+IEEE Xplore,"relaxed, 2026 only",agent skill | agentic skill | skill md,
+OpenReview,core,five core phrases across the site,
+OpenReview,venue enumeration,all public submissions to the AgentSkills 2026 workshop,
+DBLP,core,"five core phrases, executed as prefix matches",
+Google Scholar,core,five core phrases,first 100 results per query
+Crossref,core,five core phrases via query.bibliographic,"first 1,000 results per query"
+Semantic Scholar,citation tracing,references and citations of 398 seed studies,
+OpenAlex,citation tracing,references and citations of 380 seed records,

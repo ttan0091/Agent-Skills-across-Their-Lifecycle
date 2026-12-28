@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "secondary_category": {
+      "type": "string",
+      "description": "One allowed secondary category slug for the supplied parent, or unclear."
+    },
+    "confidence": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "evidence": {
+      "type": "string",
+      "description": "A short evidence sentence grounded in the title, abstract, or inspected full text."
+    },
+    "reason": {
+      "type": "string",
+      "description": "A short sentence explaining the central contribution and why it fits the selected category."
+    },
+    "used_fulltext": {
+      "type": "boolean"
+    },
+    "fulltext_url": {
+      "type": "string"
+    },
+    "needs_manual_review": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "secondary_category",
+    "confidence",
+    "evidence",
+    "reason",
+    "used_fulltext",
+    "fulltext_url",
+    "needs_manual_review"
+  ]
+}
